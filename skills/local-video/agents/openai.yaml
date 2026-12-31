@@ -1,0 +1,4 @@
+interface:
+  display_name: "文案选材与动态样片"
+  short_description: "先看文案和素材风格，选定或委托推荐后生成两镜样片，确认后完成全片"
+  default_prompt: "用 $local-video 先给我文案和素材方案，等我看稿后再做两页动态样片，样片确认后做全片。"

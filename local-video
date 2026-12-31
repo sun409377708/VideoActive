@@ -1,0 +1,5 @@
+#!/bin/zsh
+set -e
+here=${0:A:h}
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
+exec "$here/.venv/bin/python" "$here/studio.py" "$@"

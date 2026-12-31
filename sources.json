@@ -1,0 +1,57 @@
+[
+  {
+    "repo": "MengTo/Skills",
+    "sha": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+    "paths": [
+      "agent-skills/illustration/illustration-bold-pop",
+      "agent-skills/illustration/illustration-flat-with-black",
+      "agent-skills/illustration/illustration-flat",
+      "agent-skills/illustration/illustration-framed-panel",
+      "agent-skills/illustration/illustration-grainy-gouache",
+      "agent-skills/illustration/illustration-halftone-line",
+      "agent-skills/illustration/illustration-ink-sketch",
+      "agent-skills/illustration/illustration-isometric-mono",
+      "agent-skills/illustration/illustration-isometric-v2",
+      "agent-skills/illustration/illustration-line-interior",
+      "agent-skills/illustration/illustration-one-line",
+      "agent-skills/illustration/illustration-outlined-cartoon",
+      "agent-skills/illustration/illustration-teal-spot",
+      "agent-skills/illustration/illustration-two-colour-brush",
+      "agent-skills/illustration/illustration-vintage-emblem"
+    ]
+  },
+  {
+    "repo": "LottieFiles/motion-design-skill",
+    "sha": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+    "paths": [
+      "skills/motion-design"
+    ]
+  },
+  {
+    "repo": "better-auth/better-icons",
+    "sha": "033316ecb8f4982235af4111a2257e80231f5ab1",
+    "paths": [
+      "skills"
+    ]
+  },
+  {
+    "repo": "remotion-dev/skills",
+    "sha": "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
+    "paths": [
+      "skills/remotion-best-practices",
+      "skills/remotion-captions",
+      "skills/remotion-create",
+      "skills/remotion-docs",
+      "skills/remotion-elements",
+      "skills/remotion-interactivity",
+      "skills/remotion-license",
+      "skills/remotion-maps",
+      "skills/remotion-markup",
+      "skills/remotion-multimedia",
+      "skills/remotion-render",
+      "skills/remotion-saas",
+      "skills/remotion-studio",
+      "skills/remotion-upgrade"
+    ]
+  }
+]

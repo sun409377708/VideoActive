@@ -1,0 +1,10 @@
+.venv/
+jobs/
+__pycache__/
+node_modules/
+*.log
+projects.db*
+drafts/
+.ruff_cache/
+.DS_Store
+

@@ -1,0 +1,23 @@
+{
+  "name": "local-video",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio index.tsx",
+    "build": "sh build.sh",
+    "check": "node check-web.cjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.552",
+    "@remotion/player": "^4.0.552",
+    "@types/react": "19.3.4",
+    "better-icons": "1.0.4",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.97.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.552"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

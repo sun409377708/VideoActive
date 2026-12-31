@@ -1,0 +1,18 @@
+{
+  "title": "声音小实验",
+  "voice": "vivian",
+  "template": "ink",
+  "layout": "portrait",
+  "scenes": [
+    {
+      "title": "声音是怎么来的？",
+      "text": "轻轻拨一下琴弦，听见了吗？",
+      "graphic": "wave"
+    },
+    {
+      "title": "振动传到耳朵",
+      "text": "琴弦振动，带动周围的空气，把声音传到耳朵里。",
+      "graphic": "orbit"
+    }
+  ]
+}

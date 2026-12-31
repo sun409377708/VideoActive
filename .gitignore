@@ -7,4 +7,7 @@ projects.db*
 drafts/
 .ruff_cache/
 .DS_Store
+qwen-tts/.venv/
+qwen-tts/model/
+qwen-tts/output/
 

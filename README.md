@@ -90,7 +90,7 @@ Codex 可用 `$local-video`。Cursor 和 Antigravity 可在技能菜单选 `loca
 
 ## 维护
 
-保留本目录与上一级 qwen-tts、.agents/skills/cinetic-studio 的相对位置。本地入口使用绝对路径。依赖 Python 3.12、Node、FFmpeg、MLX、Chrome 或本机缓存的 Chrome Headless Shell。若需重新安装本目录依赖，运行 uv venv --python 3.12、uv pip install -r requirements.txt 和 npm ci。独立的语音环境见 [Qwen 说明](../qwen-tts/README.md)。
+配音源码在本仓库的 [qwen-tts](qwen-tts/README.md)。若本机仍把 qwen-tts 放在上一级，并且那里已有模型，程序会继续用那一份。模型权重不进 Git，按 Qwen 说明下载。设计指导仍读取上一级 `.agents/skills/cinetic-studio`。本地入口使用绝对路径。依赖 Python 3.12、Node、FFmpeg、MLX、Chrome 或本机缓存的 Chrome Headless Shell。若需重新安装本目录依赖，运行 uv venv --python 3.12、uv pip install -r requirements.txt 和 npm ci。
 
 运行 .venv/bin/python connect.py 可补齐缺少的用户配置。同名冲突时停止，修改前会在原处备份已有文件。运行 .venv/bin/python verify.py 可从四份客户端配置分别检查 MCP 握手和工具调用。
 

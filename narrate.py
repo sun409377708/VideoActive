@@ -1,7 +1,8 @@
 import json, sys
 from pathlib import Path
+from tts_path import TTS
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "qwen-tts"))
+sys.path.insert(0, str(TTS))
 from speak import synth
 
 d = Path(sys.argv[1])

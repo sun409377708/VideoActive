@@ -1,0 +1,5 @@
+.venv/
+model/
+output/
+__pycache__/
+*.log

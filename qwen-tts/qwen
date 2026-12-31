@@ -1,0 +1,4 @@
+#!/bin/zsh
+set -e
+here=${0:A:h}
+exec "$here/.venv/bin/python" "$here/speak.py" "$@"

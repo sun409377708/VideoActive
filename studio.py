@@ -10,9 +10,9 @@ from creative import (
 )
 from typing import Literal, Any
 from pydantic import BaseModel, ConfigDict, Field
+from tts_path import TTS
 
 ROOT = Path(__file__).resolve().parent
-TTS = ROOT.parent / "qwen-tts"
 JOBS = ROOT / "jobs"
 JOBS.mkdir(mode=0o700, exist_ok=True)
 BIN = ROOT / "node_modules/.bin/remotion"
